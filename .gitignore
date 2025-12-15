@@ -1,9 +1,33 @@
-# Dependencias
-node_modules/
-vendor/
-
-# Variables de entorno
-.env
-
-# Archivos del sistema
+# ======================
+# SISTEMA
+# ======================
 .DS_Store
+Thumbs.db
+
+# ======================
+# DEPENDENCIAS
+# ======================
+/node_modules/
+/vendor/
+
+# ======================
+# ARCHIVOS GENERADOS
+# ======================
+/public/build/
+
+# ======================
+# VARIABLES DE ENTORNO
+# ======================
+.env
+.env.local
+
+# ======================
+# LOGS
+# ======================
+*.log
+
+# ======================
+# IDE / EDITORES
+# ======================
+.vscode/
+.idea/
